@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valeria Ilzheeva portfolio</title>
+<meta name="claude:search" content="A personal portfolio page for a product manager and business analyst. Her career is drawn as a metro line with stations for each job, followed by three anonymised case studies, skills and contact links. White page with bold coloured lines and a clean sans-serif, like a transit map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#5a6270,#9aa3b2);--soft:light-dark(#f3f5f8,#171b22);--red:#e6261f;--blue:light-dark(#0a5cff,#4d8bff);--amber:#ffb400;--green:#00a05a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+a{color:var(--blue)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;gap:20px;justify-content:space-between;align-items:center;padding:14px max(5vw,16px);border-bottom:4px solid var(--ink);flex-wrap:wrap}
+nav b{font-weight:800;font-size:18px}
+nav div{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:10px 0}
+nav a:hover,nav a:focus-visible{color:var(--red)}
+.hero h1{font-size:clamp(38px,6vw,56px)}
+.hero p.role{font-size:clamp(19px,2.2vw,24px);font-weight:600;margin:12px 0 0}
+.hero p.intro{max-width:66ch;margin:16px 0 0;color:var(--mute)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:3px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+#map{width:100%;margin-top:28px;display:block}
+#map text{font-family:Figtree,system-ui,sans-serif}
+</style>
+<nav><b>Valeria Ilzheeva</b><div><a href="#cases">Case studies</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<section class="band hero"><div class="wrap">
+<h1>Valeria Ilzheeva</h1>
+<p class="role">Product manager and business analyst in Vienna</p>
+<p class="intro">About ten years in digital products. The last four I spent at a large digital bank, on a biometric identity platform for payments, ATMs and office access, and I took it towards external B2B partners. Before that: legal tech, an AI consumer app and clinical software. Now I study Business Informatics at TU Wien and look for product, business analysis and project roles.</p>
+<div class="btns"><a class="btn main" href="#cases">See case studies</a><a class="btn" href="CV_Ilzheeva_Valeriia.pdf" data-goatcounter-click="cv-download" data-goatcounter-title="CV download">Download CV</a><a class="btn" href="https://linkedin.com/in/ilzheeva">LinkedIn</a></div>
+<svg id="map" role="img" aria-label="Career drawn as a metro line, from customer support in 2009 to Vienna in 2026"></svg>
+</div></section>
+
+<style>
+#cases{background:var(--soft)}
+#cases h2,#skills h2,#contact h2{font-size:clamp(32px,4.5vw,44px)}
+.lead{color:var(--mute);margin:10px 0 0;max-width:66ch}
+.case{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 18px;margin-top:40px}
+.rail{position:relative}
+.rail::before{content:"";position:absolute;left:22px;top:0;bottom:-40px;width:12px;background:var(--c)}
+.case:last-child .rail::before{bottom:0}
+.dot{position:relative;width:56px;height:56px;border-radius:50%;background:var(--bg);border:10px solid var(--c)}
+.case h3{font-size:clamp(24px,3vw,32px);padding-top:10px}
+.tag{display:inline-block;margin-top:10px;font-weight:600;font-size:15px;color:var(--c2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px 28px;margin-top:16px}
+.grid h4{margin:0 0 6px;font-size:17px;font-weight:800}
+.grid p,.grid ul{margin:0}
+.grid ul{padding-left:20px}
+.fig{display:flex;align-items:baseline;gap:12px;margin-top:18px;flex-wrap:wrap}
+.fig b{font-size:clamp(40px,6vw,60px);font-weight:800;line-height:1;color:var(--c2)}
+.fig span{max-width:46ch;color:var(--mute)}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.steps span{background:var(--bg);border:3px solid var(--c);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.note{font-size:14px;color:var(--mute);margin-top:28px}
+</style>
+<section class="band" id="cases"><div class="wrap">
+<h2>Case studies</h2>
+<p class="lead">Three pieces of work from the bank. Partner names and internal figures are left out because of an NDA.</p>
+<div id="caseList"></div>
+<p class="note">Details are simplified. Happy to walk through any of them in a call.</p>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px;margin-top:22px}
+.sk div{border-top:8px solid var(--c);padding-top:12px}
+.sk h3{font-size:20px}
+.sk p{margin:8px 0 0;color:var(--mute)}
+.jobs{margin-top:34px;display:grid;gap:10px}
+.jobs div{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;padding:10px 0;border-bottom:1px solid light-dark(#dde1e7,#2a303b)}
+.jobs span{color:var(--mute);font-weight:600}
+@media(max-width:520px){.jobs div{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="band" id="skills"><div class="wrap">
+<h2>Skills and background</h2>
+<div class="sk" id="skillList"></div>
+<div class="jobs" id="jobList"></div>
+</div></section>
+
+<style>
+#contact{background:var(--ink);color:var(--bg)}
+#contact a{color:var(--bg)}
+#contact p{max-width:60ch;margin:12px 0 0}
+#contact .btn{border-color:var(--bg);color:var(--bg)}
+#contact .btn.main{background:var(--red);border-color:var(--red);color:#fff}
+</style>
+<section class="band" id="contact"><div class="wrap">
+<h2>Let's talk</h2>
+<p>I'm based in Vienna and open to employment and freelance B2B projects. I work in English, my German is still basic.</p>
+<p>lerailzheeva@icloud.com</p>
+<div class="btns"><a class="btn main" href="mailto:lerailzheeva@icloud.com" data-goatcounter-click="email-click" data-goatcounter-title="Email click">Write an email</a><a class="btn" href="CV_Ilzheeva_Valeriia.pdf" data-goatcounter-click="cv-download" data-goatcounter-title="CV download">Download CV</a><a class="btn" href="https://linkedin.com/in/ilzheeva">LinkedIn</a></div>
+</div></section>
+
+<script>
+{
+const cases=[
+{c:'var(--red)',c2:'var(--red)',t:'Taking an internal biometric platform to B2B partners',tag:'Discovery, pricing, unit economics',
+ctx:'The bank had a face verification platform that it used only for its own products. The question was whether outside companies would pay for it and how to sell it.',
+did:['Ran discovery with a carsharing service and an online dating platform, and mapped how verification would fit into their user journeys','Built three pricing models: per attempt, per success and hybrid','Modelled unit economics in five scenarios on two layers: marginal cost per check for partner prices, fixed platform cost for payback','Wrote the decision memos for leadership, including a hosted-service option when a partner asked for an on-premise model and the ML team refused over IP risk'],
+fig:'16x',figt:'The first volume estimate for one partner was 16 times too high. It counted trips, while only some events trigger a check. I rebuilt it before it went into pricing.'},
+{c:'var(--blue)',c2:'var(--blue)',t:'Turning a stuck OKR into a testable plan',tag:'Analytics, experiment design',
+ctx:'An adoption initiative had a target based on customers using three or more products. Three campaigns had already run without a measurable effect.',
+did:['Checked the data and showed that the target segment barely existed','Found the one pairing of products where growth was realistic','Replanned the work in stages, with a hard rule: no reading of LTV before adoption lift is confirmed','Wrote the data brief for the data mart owner so the team could run the test on clean data'],
+steps:['Preparation','Adoption pilot','A/B test','LTV readout']},
+{c:'var(--amber)',c2:'light-dark(#9a6b00,var(--amber))',t:'Faster compliance reviews for SDK releases',tag:'Process design, regulated products',
+ctx:'Every change to the biometric SDK went through a long compliance review, even small ones. Partners needed releases faster.',
+did:['Mapped the SDK components across four channels: mobile, POS terminals, ATMs and access control','Designed a change-criticality matrix that sorts changes by risk, so routine ones can skip the full re-assessment','Prepared the regulation document, process diagrams and the open questions for the crypto vendor'],
+steps:['Mobile','POS','ATM','Access control']}
+];
+document.getElementById('caseList').innerHTML=cases.map(k=>`<article class="case" style="--c:${k.c};--c2:${k.c2}"><div class="rail"><div class="dot"></div></div><div><h3>${k.t}</h3><span class="tag">${k.tag}</span><div class="grid"><div><h4>The problem</h4><p>${k.ctx}</p></div><div><h4>What I did</h4><ul>${k.did.map(d=>`<li>${d}</li>`).join('')}</ul></div></div>${k.fig?`<div class="fig"><b>${k.fig}</b><span>${k.figt}</span></div>`:''}${k.steps?`<div class="steps">${k.steps.map(s=>`<span>${s}</span>`).join('')}</div>`:''}</div></article>`).join('');
+
+const skills=[
+{c:'var(--red)',t:'Product',p:'Discovery and validation, product strategy and roadmaps, opportunity sizing, pricing and unit economics, backlog prioritisation'},
+{c:'var(--blue)',t:'Data',p:'SQL (PostgreSQL, Greenplum, MSSQL), product analytics, funnel and cohort analysis, A/B test design, leadership reporting'},
+{c:'var(--green)',t:'Research and delivery',p:'User interviews, CustDev, JTBD, customer journey maps, requirements, BPMN and UML, REST APIs and mobile SDKs, Scrum'},
+{c:'var(--amber)',t:'Domains and languages',p:'Fintech, digital identity, AML/KYC, legal tech, medtech, consumer AI. Russian native, English B2 (TOEFL), German beginner'}];
+document.getElementById('skillList').innerHTML=skills.map(s=>`<div style="--c:${s.c}"><h3>${s.t}</h3><p>${s.p}</p></div>`).join('');
+
+const jobs=[['2022 – 2026','Product manager / business analyst, large digital bank. Biometric identity platform, earlier AML/KYC and anti-fraud tools'],['2022','Product manager, Biopic Medical. Clinical and medical information systems'],['2021','Product manager, FunBox. AI-based dating app'],['2020 – 2021','Product manager, VK. SuperAppKit for partner services'],['2016 – 2020','Business analyst / product manager, Pravo.ru. Casebook legal-tech service and its mobile app'],['2009 – 2016','Business analysis, project management and customer support at IRTech and Lovedesign'],['2026 – now','Master\'s in Business Informatics, TU Wien']];
+document.getElementById('jobList').innerHTML=jobs.map(j=>`<div><span>${j[0]}</span><p style="margin:0">${j[1]}</p></div>`).join('');
+
+const st=[['2009','Customer support','IRTech'],['2016','Legal tech','Pravo.ru'],['2020','Social platform','VK'],['2021','Consumer AI','FunBox'],['2022','Medtech','Biopic'],['2022–26','Biometrics, fintech','Digital bank'],['2026','Vienna','TU Wien']];
+const cols=['#ffb400','#00a05a','#0a5cff','#0a5cff','#00a05a','#e6261f','#e6261f'];
+const svg=document.getElementById('map');
+function draw(){
+ const w=svg.clientWidth||700,ink=getComputedStyle(document.body).color,bg=getComputedStyle(document.body).backgroundColor;
+ let s='',pts=[];
+ if(w>=640){
+  const h=230,pad=40,step=(w-pad*2)/(st.length-1);
+  svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.style.height=h+'px';
+  st.forEach((p,i)=>{const y=i<2?150:i<5?110:70;pts.push([pad+i*step,y])});
+  for(let i=1;i<pts.length;i++){const [a,b]=pts[i-1],[c,d]=pts[i];const dy=d-b,mx=c-Math.abs(dy);s+=`<path d="M${a} ${b} L${Math.max(a,mx)} ${b} L${c} ${d}" stroke="${cols[i]}" stroke-width="14" fill="none" stroke-linejoin="round" stroke-linecap="round"/>`}
+  pts.forEach(([x,y],i)=>{const up=i%2===0;s+=`<circle cx="${x}" cy="${y}" r="13" fill="${bg}" stroke="${ink}" stroke-width="6"/><text x="${x}" y="${up?y-34:y+44}" text-anchor="middle" font-weight="800" font-size="16" fill="${ink}">${st[i][2]}</text><text x="${x}" y="${up?y-16:y+62}" text-anchor="middle" font-size="13" fill="${ink}" opacity=".7">${st[i][0]} · ${st[i][1]}</text>`});
+ }else{
+  const step=58,h=st.length*step+10,x=28;
+  svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.style.height=h+'px';
+  st.forEach((p,i)=>pts.push([x,24+i*step]));
+  for(let i=1;i<pts.length;i++)s+=`<line x1="${x}" y1="${pts[i-1][1]}" x2="${x}" y2="${pts[i][1]}" stroke="${cols[i]}" stroke-width="12" stroke-linecap="round"/>`;
+  pts.forEach(([x,y],i)=>{s+=`<circle cx="${x}" cy="${y}" r="12" fill="${bg}" stroke="${ink}" stroke-width="5"/><text x="${x+26}" y="${y-2}" font-weight="800" font-size="16" fill="${ink}">${st[i][2]}</text><text x="${x+26}" y="${y+16}" font-size="13" fill="${ink}" opacity=".7">${st[i][0]} · ${st[i][1]}</text>`});
+ }
+ svg.innerHTML=s;
+}
+const ro=new ResizeObserver(draw);ro.observe(svg);
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+}
+</script>
+<script data-goatcounter="https://ilzheeva.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
